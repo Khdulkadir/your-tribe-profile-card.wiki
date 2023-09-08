@@ -1,2 +1,2 @@
 
-![down-arrow](https://github.com/Khdulkadir/your-tribe-profile-card/assets/144004145/f4142086-aa5e-4cda-a811-7874e9336d2a)
+![20230908_121108](https://github.com/Khdulkadir/your-tribe-profile-card/assets/144004145/3fb6f1fb-92f4-4986-98f4-6edb778c95a3)
